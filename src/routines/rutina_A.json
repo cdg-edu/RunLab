@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "exportedAt": "2026-11-30T12:48:53.785Z",
+  "routines": [
+    {
+      "id": "78c9f0b8-87ae-41bd-a22a-f87b5df94989",
+      "name": "Fuerza A",
+      "description": "Dominante de cuádriceps y glúteos. Prioridad al trabajo unilateral manteniendo una base bilateral.",
+      "createdAt": "2026-11-30T12:48:53.785Z",
+      "updatedAt": "2026-11-30T12:48:53.785Z",
+      "exercises": [
+        {
+          "exerciseId": "3dff8a62-06b5-4971-b7a0-d5142131da63",
+          "order": 0,
+          "sets": 3,
+          "reps": "6-8",
+          "rest": 120
+        },
+        {
+          "exerciseId": "c50e41ba-c564-4719-bc6d-0ec2638ec76b",
+          "order": 1,
+          "sets": 2,
+          "reps": "8",
+          "rest": 90
+        },
+        {
+          "exerciseId": "56038b2f-cf53-4547-80f6-3f90956ee7fa",
+          "order": 2,
+          "sets": 2,
+          "reps": "10",
+          "rest": 90
+        },
+        {
+          "exerciseId": "93a308f0-d559-4cee-a1b3-0ad3eeca5268",
+          "order": 3,
+          "sets": 2,
+          "reps": "10",
+          "rest": 90
+        },
+        {
+          "exerciseId": "ae1a1ab2-c492-4566-bd68-2616f6fa88f3",
+          "order": 4,
+          "sets": 3,
+          "reps": "30-40 s",
+          "rest": 60
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "3dff8a62-06b5-4971-b7a0-d5142131da63",
+      "name": "Sentadilla con barra",
+      "muscles": [
+        "Cuádriceps",
+        "Glúteos"
+      ],
+      "type": "bilateral"
+    },
+    {
+      "id": "c50e41ba-c564-4719-bc6d-0ec2638ec76b",
+      "name": "Sentadilla búlgara",
+      "muscles": [
+        "Cuádriceps",
+        "Glúteos"
+      ],
+      "type": "unilateral"
+    },
+    {
+      "id": "56038b2f-cf53-4547-80f6-3f90956ee7fa",
+      "name": "Prensa unilateral",
+      "muscles": [
+        "Cuádriceps",
+        "Glúteos"
+      ],
+      "type": "unilateral"
+    },
+    {
+      "id": "93a308f0-d559-4cee-a1b3-0ad3eeca5268",
+      "name": "Puente de glúteo unilateral",
+      "muscles": [
+        "Glúteos",
+        "Isquiotibiales"
+      ],
+      "type": "unilateral"
+    },
+    {
+      "id": "ae1a1ab2-c492-4566-bd68-2616f6fa88f3",
+      "name": "Plancha",
+      "muscles": [
+        "Core"
+      ],
+      "type": "bilateral"
+    }
+  ]
+}

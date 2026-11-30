@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "exercises": [
+    { "id": "plantilla-sentadilla", "name": "Sentadilla goblet", "muscles": ["Piernas", "Glúteos"], "type": "bilateral", "description": "Mantén el torso erguido." },
+    { "id": "plantilla-zancada", "name": "Zancada atrás", "muscles": ["Piernas", "Glúteos"], "type": "unilateral" }
+  ],
+  "routines": [
+    {
+      "id": "plantilla-rutina-cuerpo-completo",
+      "name": "Cuerpo completo (ejemplo)",
+      "description": "Rutina de muestra cargada desde src/routines.",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z",
+      "exercises": [
+        { "exerciseId": "plantilla-sentadilla", "order": 0, "sets": 3, "reps": "8", "rest": 90 },
+        { "exerciseId": "plantilla-zancada", "order": 1, "sets": 3, "reps": "10", "rest": 60 }
+      ]
+    }
+  ]
+}
