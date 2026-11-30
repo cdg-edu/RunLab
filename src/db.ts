@@ -1,3 +1,4 @@
+/// <reference types="vite/client" />
 import Dexie, {type EntityTable} from 'dexie'; import type {Exercise,Routine,Workout,WorkoutExercise} from './model';
 class RunLabDB extends Dexie { exercises!:EntityTable<Exercise,'id'>; routines!:EntityTable<Routine,'id'>; workouts!:EntityTable<Workout,'id'>; constructor(){super('runlab-strength');this.version(1).stores({exercises:'id,name',routines:'id,name,updatedAt',workouts:'id,status,startedAt,completedAt'});}}
 export const db=new RunLabDB();
